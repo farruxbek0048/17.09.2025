@@ -13,7 +13,7 @@ body{
 }
 
 .loader span{
-    font-size: 60px;
+    font-size: 40px;
     text-transform: uppercase;
     color: aqua;
     font-weight: bold;
